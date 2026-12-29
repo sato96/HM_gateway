@@ -1,0 +1,11 @@
+#core
+fastapi
+uvicorn
+jinja2
+mysql-connector-python
+python-dotenv
+# HM libraries
+HM_requests @ git+https://github.com/sato96/HM_requests.git@main
+HM_response @ git+https://github.com/sato96/HM_response.git@dev
+HM_db_connector @ git+https://github.com/sato96/HM_db_connector.git@develop
+HM_notification @ git+https://github.com/sato96/HM_notification.git@main
